@@ -1,0 +1,8 @@
+Cleanup backup list
+===================
+
+Planned safe cleanup for the portfolio project:
+- Remove unused asset: assets/profile.svg
+- Remove unused JavaScript code related to a non-existent resume link selector
+
+No UI, content, routes, or functionality are expected to change.
